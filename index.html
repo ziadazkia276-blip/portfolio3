@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ZYAD.DEV | Futuristic Portfolio</title>
+
+    <meta name="description"
+          content="ZYAD.DEV - Personal Web Developer Portfolio">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="loader" id="loader">
+    <h2>ZYAD<span>.DEV</span></h2>
+    <p>INITIALIZING SYSTEM...</p>
+</div>
+
+<header>
+    <nav class="navbar container">
+
+        <a href="#home" class="logo">
+            ZYAD<span>.DEV</span>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle"
+                aria-label="Buka menu" aria-expanded="false">
+            ☰
+        </button>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+    </nav>
+</header>
+
+<main>
+
+<!-- HOME -->
+<section class="hero container" id="home">
+
+    <div class="hero-content reveal">
+
+        <p class="subtitle">
+            WELCOME TO THE DIGITAL WORLD
+        </p>
+
+        <h1>
+            I'M <span>ZYAD</span>
+        </h1>
+
+        <h2>
+            <span id="typing">Web Developer</span>
+        </h2>
+
+        <p class="description">
+            Saya seorang programmer yang tertarik dengan
+            teknologi, desain modern, pengembangan website,
+            dan inovasi digital masa depan.
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="#projects" class="btn primary">
+                Explore Projects ↗
+            </a>
+
+            <a href="https://github.com/ziadazkia276-blip"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="btn secondary">
+                GitHub Profile
+            </a>
+
+        </div>
+
+        <div class="social">
+            <a href="https://github.com/ziadazkia276-blip"
+               target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a href="#contact">Contact</a>
+        </div>
+
+    </div>
+
+    <div class="hero-visual reveal">
+
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+
+        <div class="profile-circle">
+            <img src="assets/profile.jpg"
+                 alt="Foto profil ZYAD"
+                 onerror="this.style.display='none'">
+            <span class="profile-letter">Z</span>
+        </div>
+
+        <div class="floating-tag tag-one">HTML / CSS</div>
+        <div class="floating-tag tag-two">JAVASCRIPT</div>
+        <div class="floating-tag tag-three">PHP / LARAVEL</div>
+
+    </div>
+
+</section>
+
+<!-- ABOUT -->
+<section class="section container" id="about">
+
+    <p class="subtitle">01 / INTRODUCTION</p>
+
+    <h2 class="section-title">
+        ABOUT <span>ME</span>
+    </h2>
+
+    <div class="glass-box reveal">
+
+        <h3>Who Am I?</h3>
+
+        <p>
+            Halo! Saya ZYAD, seorang pengembang website
+            yang memiliki minat dalam dunia teknologi
+            dan pemrograman.
+
+            Saya terus mempelajari HTML, CSS, JavaScript,
+            PHP, dan Laravel untuk membangun aplikasi
+            serta website yang modern dan bermanfaat.
+        </p>
+
+        <p>
+            Saya percaya bahwa teknologi dapat memberikan
+            solusi kreatif untuk berbagai kebutuhan.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- SKILLS -->
+<section class="section container" id="skills">
+
+    <p class="subtitle">02 / TECHNOLOGY</p>
+
+    <h2 class="section-title">
+        MY <span>SKILLS</span>
+    </h2>
+
+    <div class="skills-grid">
+
+        <div class="skill-card reveal">
+            <div class="skill-icon">01</div>
+            <h3>HTML5</h3>
+            <p>Website Structure</p>
+        </div>
+
+        <div class="skill-card reveal">
+            <div class="skill-icon">02</div>
+            <h3>CSS3</h3>
+            <p>Modern Interface</p>
+        </div>
+
+        <div class="skill-card reveal">
+            <div class="skill-icon">03</div>
+            <h3>JavaScript</h3>
+            <p>Interactive Website</p>
+        </div>
+
+        <div class="skill-card reveal">
+            <div class="skill-icon">04</div>
+            <h3>PHP</h3>
+            <p>Backend Development</p>
+        </div>
+
+        <div class="skill-card reveal">
+            <div class="skill-icon">05</div>
+            <h3>Laravel</h3>
+            <p>PHP Framework</p>
+        </div>
+
+        <div class="skill-card reveal">
+            <div class="skill-icon">06</div>
+            <h3>GitHub</h3>
+            <p>Version Control</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- PROJECTS -->
+<section class="section container" id="projects">
+
+    <p class="subtitle">03 / MY WORK</p>
+
+    <h2 class="section-title">
+        FEATURED <span>PROJECTS</span>
+    </h2>
+
+    <div class="projects-grid">
+
+        <article class="project-card reveal">
+            <div class="project-number">PROJECT 01</div>
+            <h3>Portfolio Website</h3>
+            <p>
+                Website personal dengan tampilan
+                futuristik dan responsif.
+            </p>
+            <div class="project-tech">
+                HTML • CSS • JavaScript
+            </div>
+            <a href="#contact">View Project ↗</a>
+        </article>
+
+        <article class="project-card reveal">
+            <div class="project-number">PROJECT 02</div>
+            <h3>Cashier Application</h3>
+            <p>
+                Aplikasi kasir untuk mengelola
+                transaksi dan data produk.
+            </p>
+            <div class="project-tech">
+                PHP • MySQL
+            </div>
+            <a href="#contact">View Project ↗</a>
+        </article>
+
+        <article class="project-card reveal">
+            <div class="project-number">PROJECT 03</div>
+            <h3>Laravel Web App</h3>
+            <p>
+                Aplikasi website menggunakan
+                framework Laravel.
+            </p>
+            <div class="project-tech">
+                PHP • Laravel • MySQL
+            </div>
+            <a href="#contact">View Project ↗</a>
+        </article>
+
+    </div>
+
+</section>
+
+<!-- CONTACT -->
+<section class="section container" id="contact">
+
+    <p class="subtitle">04 / CONNECT</p>
+
+    <h2 class="section-title">
+        CONTACT <span>ME</span>
+    </h2>
+
+    <div class="glass-box contact-box reveal">
+
+        <h3>Let's Build Something Great!</h3>
+
+        <p>
+            Silakan kirim pesan melalui formulir
+            di bawah ini.
+        </p>
+
+        <form action="contact.php" method="POST">
+
+            <input type="text"
+                   name="name"
+                   placeholder="Nama lengkap"
+                   maxlength="100"
+                   required>
+
+            <input type="email"
+                   name="email"
+                   placeholder="Alamat email"
+                   maxlength="254"
+                   required>
+
+            <textarea name="message"
+                      placeholder="Tuliskan pesan..."
+                      maxlength="3000"
+                      rows="5"
+                      required></textarea>
+
+            <button type="submit" class="btn primary">
+                SEND MESSAGE ↗
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+
+</main>
+
+<footer>
+    <p>© <span id="year"></span> ZYAD.DEV</p>
+    <a href="#home">BACK TO TOP ↑</a>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
